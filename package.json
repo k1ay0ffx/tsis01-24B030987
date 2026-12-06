@@ -1,0 +1,10 @@
+{
+  "name": "tsis01-24b030987",
+  "private": true,
+  "scripts": {
+    "test": "playwright test tests/site.spec.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  }
+}
