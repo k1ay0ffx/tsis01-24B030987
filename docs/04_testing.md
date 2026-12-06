@@ -22,7 +22,8 @@ The following results are recorded in [`tests.csv`](tests.csv):
 - **Phone check — PASS (T-10, user-reported):** the owner reports that all three languages work on a phone.
 - **Second-person check — PASS (T-11, user-reported):** a friend reports the site and language switching worked on another device.
 - **Firefox check — PASS (T-12, user-reported).**
-- **Locale persistence after reload — FAIL (T-13, user-reported):** the selected language was not restored after reload.
+- **Locale persistence after reload — FAIL (T-13, user-reported):** the selected language was reported not to restore after reload. This historical result remains unchanged.
+- **Locale persistence retest — PASS (T-18, browser retest of the deployed site):** after selecting RU and reloading, `html lang` and the stored language were `ru`; after selecting KK and reloading, both were `kk`. Evidence: [`evidence/2026-12-06-locale-persistence-retest.png`](evidence/2026-12-06-locale-persistence-retest.png). No repository source fix is recorded; deployed `app.js` matches `src/app.js`, and the discrepancy between T-13 and T-18 is unexplained.
 - **Kazakh-letter rendering on the deployed site — PASS (T-14, user-reported).**
 - **Deployed content checks after the content update — PASS (T-15, T-16, T-17, user-reported):** education/subjects; achievements, activities, projects, and plans; and contact/privacy, respectively.
 
@@ -39,12 +40,12 @@ A source-level review of `src/` found:
 
 ## Acceptance-criteria traceability
 
-`tests.csv` contains **17 records: 15 PASS and 2 FAIL**. One FAIL is the initial desktop keyboard-test attempt, corrected and rerun as PASS; the other is locale persistence after reload.
+`tests.csv` contains **18 records: 16 PASS and 2 FAIL**. One FAIL is the initial desktop keyboard-test attempt, corrected and rerun as PASS; the other is the historical locale-persistence result in T-13, followed by a passing retest in T-18.
 
 | Acceptance criterion | Test IDs | Result |
 |---|---|---|
 | AC-01 — Intro/profile information | T-09 | PASS — user-reported deployed-site check with screenshot evidence |
-| AC-02 — Language switching and persistence | T-01, T-10, T-11, T-13, T-14 | Mixed — switching (T-01), phone (T-10), friend (T-11), and deployed Kazakh rendering (T-14) PASS; reload persistence (T-13) FAIL |
+| AC-02 — Language switching and persistence | T-01, T-10, T-11, T-13, T-14, T-18 | Mixed — switching (T-01), phone (T-10), friend (T-11), deployed Kazakh rendering (T-14), and reload retest (T-18) PASS; historical reload result (T-13) FAIL |
 | AC-03 — Education and coursework | T-15 | PASS — user-reported deployed content check |
 | AC-04 — Achievements, activities, projects, and plans | T-16 | PASS — user-reported deployed content check |
 | AC-05 — Contact and privacy | T-17 | PASS — user-reported deployed content check |
