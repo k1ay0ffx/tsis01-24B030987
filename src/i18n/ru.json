@@ -30,8 +30,7 @@
     "city": "Алматы",
     "focus": "Направления: DevSecOps и облачная инженерия",
     "previousLabel": "ПРЕДЫДУЩАЯ ШКОЛА",
-    "previousValue": "TODO: добавьте название школы",
-    "previousNote": "Информация о школе пока не предоставлена."
+    "previousValue": "Talant 1"
   },
   "subjects": {
     "kicker": "02 — УЧЕБНЫЕ ДИСЦИПЛИНЫ",
@@ -52,8 +51,8 @@
     "kicker": "05 — ИЗБРАННЫЕ РАБОТЫ",
     "title": "Проекты",
     "intro": "Подборка работ, которая будет пополняться.",
-    "todoTitle": "TODO: добавьте проект",
-    "todoDescription": "Информация о проектах и ссылки пока не предоставлены."
+    "accountTitle": "Аккаунт GitLab",
+    "accountDescription": "Мой аккаунт GitLab, там есть проекты."
   },
   "plans": {
     "kicker": "06 — ДАЛЬШЕ",
@@ -63,8 +62,9 @@
   "contact": {
     "kicker": "07 — НА СВЯЗИ",
     "title": "Будем на связи.",
-    "intro": "Здесь можно указать общедоступную почту или профиль GitHub.",
-    "todo": "TODO: добавьте адрес электронной почты или ссылку на GitHub"
+    "intro": "Мои профили GitHub и LinkedIn:",
+    "github": "GitHub: github.com/k1ay0ffx",
+    "linkedin": "LinkedIn: linkedin.com/in/nursultan-atamuratov"
   },
   "privacy": {
     "title": "Конфиденциальность",
@@ -77,7 +77,7 @@
   "lists": {
     "subjects": ["TODO: добавьте завершённые дисциплины"],
     "achievements": ["TODO: добавьте достижения"],
-    "activities": ["TODO: добавьте внеучебные занятия и интересы"],
+    "activities": ["speedqubeing, caedistry"],
     "plans": ["TODO: добавьте личные и учебные планы"]
   },
   "accessibility": {

@@ -138,7 +138,7 @@ h2 { margin-bottom: 8px; font-family: var(--serif); font-size: clamp(36px, 5vw, 
 .placeholder-list li { flex: 1 1 230px; max-width: 340px; padding: 14px 17px; border: 1px dashed #cbd6cc; border-radius: 3px; color: var(--muted-strong); font-size: 12px; }
 .projects-section { padding: 88px 0; background: #eaf0e8; }
 .projects-inner .section-heading { margin-bottom: 34px; }
-.project-placeholder { display: grid; grid-template-columns: 50px 1fr 24px; align-items: center; gap: 18px; padding: 22px 24px; border: 1px solid #d4dfd4; background: rgb(255 255 255 / 66%); }
+.project-placeholder { display: grid; grid-template-columns: 50px 1fr 24px; align-items: center; gap: 18px; padding: 22px 24px; border: 1px solid #d4dfd4; background: rgb(255 255 255 / 66%); text-decoration: none; }
 .project-count { align-self: start; color: var(--muted-strong); font-family: var(--serif); font-size: 20px; }
 .project-placeholder h3 { margin-bottom: 4px; font-family: var(--serif); font-size: 20px; font-weight: 400; }
 .project-placeholder p { margin-bottom: 0; color: var(--muted); font-size: 12px; }
@@ -148,6 +148,7 @@ h2 { margin-bottom: 8px; font-family: var(--serif); font-size: clamp(36px, 5vw, 
 .contact-inner .section-kicker { color: #b7ccaa; }
 .contact-inner h2 { margin-bottom: 12px; font-size: clamp(44px, 6vw, 64px); }
 .contact-inner > p:not(.section-kicker) { margin-bottom: 22px; color: #d0dbd0; font-size: 13px; }
+.contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .contact-placeholder { display: inline-block; max-width: 100%; padding: 10px 15px; border: 1px solid rgb(255 255 255 / 32%); border-radius: 3px; color: #e0eadc; font-size: 11px; overflow-wrap: anywhere; }
 .privacy-section { display: grid; grid-template-columns: 38px 1fr; gap: 16px; align-items: start; padding-top: 37px; padding-bottom: 37px; border-bottom: 1px solid var(--line); }
 .privacy-icon { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid #cbd8cb; border-radius: 50%; color: var(--green); font-size: 19px; }

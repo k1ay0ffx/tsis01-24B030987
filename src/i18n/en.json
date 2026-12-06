@@ -30,8 +30,7 @@
     "city": "Almaty",
     "focus": "Focus: DevSecOps and Cloud Engineering",
     "previousLabel": "PREVIOUS SCHOOL",
-    "previousValue": "TODO: add school name",
-    "previousNote": "School details have not been provided yet."
+    "previousValue": "Talant 1"
   },
   "subjects": {
     "kicker": "02 — COURSEWORK",
@@ -52,8 +51,8 @@
     "kicker": "05 — SELECTED WORK",
     "title": "Projects",
     "intro": "A growing collection of things I’ve worked on.",
-    "todoTitle": "TODO: add a project",
-    "todoDescription": "Project details and links have not been provided yet."
+    "accountTitle": "GitLab account",
+    "accountDescription": "My GitLab account; there are projects there."
   },
   "plans": {
     "kicker": "06 — NEXT",
@@ -63,8 +62,9 @@
   "contact": {
     "kicker": "07 — SAY HELLO",
     "title": "Let’s connect.",
-    "intro": "For now, add a public email address or GitHub profile here.",
-    "todo": "TODO: add an email address or GitHub profile link"
+    "intro": "My GitHub and LinkedIn profiles:",
+    "github": "GitHub: github.com/k1ay0ffx",
+    "linkedin": "LinkedIn: linkedin.com/in/nursultan-atamuratov"
   },
   "privacy": {
     "title": "Privacy",
@@ -77,7 +77,7 @@
   "lists": {
     "subjects": ["TODO: add completed subjects"],
     "achievements": ["TODO: add achievements"],
-    "activities": ["TODO: add extracurricular activities and interests"],
+    "activities": ["speedqubeing, caedistry"],
     "plans": ["TODO: add personal and academic plans"]
   },
   "accessibility": {

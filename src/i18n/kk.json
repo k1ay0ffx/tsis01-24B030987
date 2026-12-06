@@ -30,8 +30,7 @@
     "city": "Алматы",
     "focus": "Бағыттар: DevSecOps және бұлттық инженерия",
     "previousLabel": "БҰРЫНҒЫ МЕКТЕП",
-    "previousValue": "TODO: мектеп атауын қосыңыз",
-    "previousNote": "Мектеп туралы ақпарат әлі берілген жоқ."
+    "previousValue": "Talant 1"
   },
   "subjects": {
     "kicker": "02 — ОҚУ ПӘНДЕРІ",
@@ -52,8 +51,8 @@
     "kicker": "05 — ТАҢДАЛҒАН ЖҰМЫСТАР",
     "title": "Жобалар",
     "intro": "Уақыт өте толықтырылатын жұмыстар топтамасы.",
-    "todoTitle": "TODO: жоба қосыңыз",
-    "todoDescription": "Жобалар туралы мәлімет пен сілтемелер әлі берілген жоқ."
+    "accountTitle": "GitLab аккаунты",
+    "accountDescription": "Менің GitLab аккаунтым, онда жобалар бар."
   },
   "plans": {
     "kicker": "06 — КЕЛЕСІ ҚАДАМ",
@@ -63,8 +62,9 @@
   "contact": {
     "kicker": "07 — БАЙЛАНЫС",
     "title": "Байланысайық.",
-    "intro": "Бұл жерге ашық электрондық пошта мекенжайын немесе GitHub профилін қосыңыз.",
-    "todo": "TODO: электрондық пошта мекенжайын немесе GitHub профиліне сілтемені қосыңыз"
+    "intro": "Менің GitHub және LinkedIn профильдерім:",
+    "github": "GitHub: github.com/k1ay0ffx",
+    "linkedin": "LinkedIn: linkedin.com/in/nursultan-atamuratov"
   },
   "privacy": {
     "title": "Құпиялылық",
@@ -77,7 +77,7 @@
   "lists": {
     "subjects": ["TODO: аяқталған пәндерді қосыңыз"],
     "achievements": ["TODO: жетістіктерді қосыңыз"],
-    "activities": ["TODO: сабақтан тыс істер мен қызығушылықтарды қосыңыз"],
+    "activities": ["speedqubeing, caedistry"],
     "plans": ["TODO: жеке және оқу жоспарларын қосыңыз"]
   },
   "accessibility": {
