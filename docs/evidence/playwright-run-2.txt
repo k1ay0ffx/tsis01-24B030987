@@ -1,0 +1,14 @@
+npm notice run test
+npm notice run playwright test tests/site.spec.js
+
+Running 7 tests using 1 worker
+
+  ✓  1 tests/site.spec.js:75:1 › language buttons update the document language and translated text (698ms)
+  ✓  2 tests/site.spec.js:88:1 › all required data-section blocks exist (282ms)
+  ✓  3 tests/site.spec.js:96:1 › there is no horizontal scrolling at 375px in each language (505ms)
+  ✓  4 tests/site.spec.js:114:1 › every image has an alt attribute (247ms)
+  ✓  5 tests/site.spec.js:119:1 › internal links resolve to existing page targets (341ms)
+  ✓  6 tests/site.spec.js:144:1 › keyboard navigation reaches and activates header links and language buttons (1.1s)
+  ✓  7 tests/site.spec.js:185:1 › mobile menu opens with Enter and Escape closes it and restores focus (318ms)
+
+  7 passed (5.6s)

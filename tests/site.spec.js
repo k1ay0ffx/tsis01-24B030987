@@ -140,3 +140,70 @@ test("internal links resolve to existing page targets", async ({ page, request }
     }
   }
 });
+
+test("keyboard navigation reaches and activates header links and language buttons", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await page.goto(baseURL);
+
+  const navigationLinks = page.locator("#primary-nav a");
+  const languageButtons = ["kk", "ru", "en"].map((language) =>
+    page.getByTestId(`lang-${language}`),
+  );
+
+  await page.keyboard.press("Tab");
+  await expect(page.locator(".skip-link")).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(page.locator(".brand")).toBeFocused();
+
+  const sections = ["intro", "education", "projects", "contact"];
+  for (const link of await navigationLinks.all()) {
+    await page.keyboard.press("Tab");
+    await expect(link).toBeFocused();
+  }
+
+  for (const [index, language] of ["kk", "ru", "en"].entries()) {
+    await page.keyboard.press("Tab");
+    await expect(languageButtons[index]).toBeFocused();
+    await page.keyboard.press("Enter");
+    await expect(page.locator("html")).toHaveAttribute("lang", language);
+    await expect(page.locator('[data-i18n="hero.greeting"]')).toHaveText(
+      messages[language].hero.greeting,
+    );
+  }
+
+  for (const [index, section] of sections.entries()) {
+    await page.goto(baseURL);
+    for (let tabCount = 0; tabCount < index + 3; tabCount += 1) {
+      await page.keyboard.press("Tab");
+    }
+    await expect(navigationLinks.nth(index)).toBeFocused();
+    await page.keyboard.press("Enter");
+    await expect(page).toHaveURL(new RegExp(`#${section}$`));
+  }
+});
+
+test("mobile menu opens with Enter and Escape closes it and restores focus", async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto(baseURL);
+
+  const menuButton = page.getByTestId("menu");
+  const firstNavigationLink = page.locator("#primary-nav a").first();
+
+  await page.keyboard.press("Tab");
+  await expect(page.locator(".skip-link")).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(page.locator(".brand")).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(menuButton).toBeFocused();
+
+  await page.keyboard.press("Enter");
+  await expect(menuButton).toHaveAttribute("aria-expanded", "true");
+  await expect(firstNavigationLink).toBeVisible();
+
+  await page.keyboard.press("Tab");
+  await expect(firstNavigationLink).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(menuButton).toHaveAttribute("aria-expanded", "false");
+  await expect(firstNavigationLink).toBeHidden();
+  await expect(menuButton).toBeFocused();
+});
