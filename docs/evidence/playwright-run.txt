@@ -1,0 +1,9 @@
+Running 5 tests using 1 worker
+
+  ✓  1 tests/site.spec.js:75:1 › language buttons update the document language and translated text (681ms)
+  ✓  2 tests/site.spec.js:88:1 › all required data-section blocks exist (304ms)
+  ✓  3 tests/site.spec.js:96:1 › there is no horizontal scrolling at 375px in each language (525ms)
+  ✓  4 tests/site.spec.js:114:1 › every image has an alt attribute (232ms)
+  ✓  5 tests/site.spec.js:119:1 › internal links resolve to existing page targets (324ms)
+
+  5 passed (3.9s)

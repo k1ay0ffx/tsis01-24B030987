@@ -1,0 +1,17 @@
+flowchart LR
+    Visitor[Visitor] --> Browser[Browser]
+    Host[Static host: planned HTTPS deployment] --> HTML[index.html]
+    Host --> CSS[style.css]
+    Host --> JS[app.js]
+    Host --> KK[i18n/kk.json]
+    Host --> RU[i18n/ru.json]
+    Host --> EN[i18n/en.json]
+    Browser --> HTML
+    Browser --> CSS
+    Browser --> JS
+    JS -->|fetch selected locale| KK
+    JS -->|fetch selected locale| RU
+    JS -->|fetch selected locale| EN
+    JS -->|read and save preference| Storage[(localStorage)]
+    JS -->|textContent, title, html lang, aria labels| DOM[Rendered page]
+    Browser --> DOM

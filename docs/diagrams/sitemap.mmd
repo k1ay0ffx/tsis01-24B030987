@@ -1,0 +1,23 @@
+flowchart TD
+    Site["Single page: / (src/index.html)"]
+
+    subgraph Sections["Sections in document order"]
+        Intro["Intro"]
+        Education["Education"]
+        Subjects["Subjects"]
+        Achievements["Achievements"]
+        Activities["Activities and interests"]
+        Projects["Projects"]
+        Plans["Plans"]
+        Contact["Contact"]
+        Privacy["Privacy"]
+        Footer["Footer: back to top"]
+        Intro --> Education --> Subjects --> Achievements --> Activities --> Projects --> Plans --> Contact --> Privacy --> Footer
+    end
+
+    Site --> Intro
+    Site --> Education
+    Site --> Projects
+    Site --> Contact
+    Site --> Privacy
+    Footer --> Intro

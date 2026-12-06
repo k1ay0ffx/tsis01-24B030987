@@ -1,0 +1,21 @@
+sequenceDiagram
+    actor Visitor
+    participant Browser as Visitor browser
+    participant Host as Static file host
+    participant App as app.js
+    participant Locale as i18n JSON
+    participant Storage as localStorage
+
+    Visitor->>Browser: Open the personal site
+    Browser->>Host: Request index.html, style.css, app.js
+    Host-->>Browser: Return static files
+    App->>Storage: Read saved language
+    Storage-->>App: kk, ru, en, or no saved value
+    App->>Locale: Fetch selected locale JSON
+    Locale-->>App: Return localized strings
+    App->>Browser: Update text, title, lang, and labels
+    Visitor->>Browser: Choose language or follow a section link
+    Browser->>App: Dispatch language-button click
+    App->>Locale: Fetch locale if not cached
+    App->>Storage: Save selected language
+    App->>Browser: Apply translated content and html lang
