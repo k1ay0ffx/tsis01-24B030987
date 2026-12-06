@@ -1,6 +1,6 @@
 # Desktop wireframe
 
-Low-fidelity outline of the single-page layout in `src/index.html` at desktop widths. The header menu button is hidden at desktop sizes; navigation links and language buttons remain visible. Bracketed TODOs represent existing placeholders, not proposed content.
+Low-fidelity outline of the single-page layout in `src/index.html` at desktop widths. The header menu button is hidden at desktop sizes; navigation links and language buttons remain visible. The subjects and achievements sections show their unpublished-details notice.
 
 ```text
 +--------------------------------------------------------------------------------+
@@ -21,34 +21,35 @@ Low-fidelity outline of the single-page layout in `src/index.html` at desktop wi
 | My current studies and the path that brought me here.                          |
 | +--------------------------------------+  +----------------------------------+ |
 | | CURRENT STUDY                        |  | PREVIOUS SCHOOL                  | |
-| | Computer Systems & Software          |  | TODO: add school name            | |
-| | Engineering · KBTU · Almaty          |  | School details not provided      | |
-| | Focus: DevSecOps and Cloud Eng.      |  +----------------------------------+ |
+| | Computer Systems & Software          |  | Talant 1                         | |
+| | Engineering · KBTU · Almaty          |  +----------------------------------+ |
+| | Focus: DevSecOps and Cloud Eng.      |                                      |
 | +--------------------------------------+                                      |
 +--------------------------------------------------------------------------------+
 | SUBJECTS                                                   Introductory note   |
-| [TODO: add completed subjects]                                                |
+| [Details for this section are not published yet.]                             |
 +--------------------------------------------------------------------------------+
 | ACHIEVEMENTS                                              Introductory note   |
-| [TODO: add achievements]                                                      |
+| [Details for this section are not published yet.]                             |
 +--------------------------------------------------------------------------------+
 | EXTRACURRICULAR                                            Introductory note   |
-| [TODO: add extracurricular activities and interests]                          |
+| [speedqubeing, caedistry]                                                     |
 +--------------------------------------------------------------------------------+
 | PROJECTS                                                                        |
 | Introductory text                                                               |
 | +------+-------------------------------------------------------------+--------+ |
-| |  01  | TODO: add a project                                      |   ↗    | |
-| |      | Project details and links have not been provided yet.    |        | |
+| |  01  | GitLab account                                          |   ↗    | |
+| |      | My GitLab account; there are projects there.             |        | |
 | +------+-------------------------------------------------------------+--------+ |
 +--------------------------------------------------------------------------------+
 | PLANS                                                      Introductory note   |
-| [TODO: add personal and academic plans]                                        |
+| Keep deepening my skills in DevSecOps and Cloud Engineering                   |
+| during my studies at KBTU.                                                     |
 +--------------------------------------------------------------------------------+
 | CONTACT — centered dark band                                                   |
 | Let’s connect.                                                                 |
-| Public email or GitHub prompt                                                  |
-| [TODO: add an email address or GitHub profile link]                            |
+| Public GitHub and LinkedIn profiles                                            |
+| github.com/k1ay0ffx · linkedin.com/in/nursultan-atamuratov                     |
 +--------------------------------------------------------------------------------+
 | PRIVACY                                                                        |
 | [◎]  Privacy statement about intentionally shared information, no form or     |

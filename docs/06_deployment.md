@@ -22,8 +22,8 @@ The screenshot references and HTTPS smoke result are recorded together as T-09 i
 
 - The site is a static frontend with no backend or authentication.
 - There is no contact form; visitors can use the supplied public GitHub and LinkedIn profile links.
-- Completed subjects, achievements, and plans remain TODO because details have not been supplied.
+- Subject and achievement details are deliberately not published; those sections show a neutral notice. Plans contain a short statement about continuing DevSecOps and Cloud Engineering studies at KBTU.
 - The projects section links to the supplied GitLab account and says there are projects there; individual project descriptions have not been supplied.
-- The selected-language restoration after reload was reported to fail (T-13 in `docs/tests.csv`), despite localStorage read/write code in the client.
+- T-13 records an earlier reported failure to restore the selected language after reload. The deployed-site browser retest passed for RU and KK (T-18; evidence: `docs/evidence/2026-12-06-locale-persistence-retest.png`). No repository source fix is recorded, and the difference between the two results is unexplained.
 - InfinityFree plan-specific quotas, availability guarantees, and account/SSL configuration details are not recorded or independently verified here. The HTTPS smoke check does not establish those details.
 - No deployment credentials are included in this document.

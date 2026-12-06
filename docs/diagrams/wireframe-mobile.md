@@ -1,6 +1,6 @@
 # Mobile wireframe
 
-Low-fidelity outline of the responsive single-page layout in `src/index.html` at widths up to 430px. The initial menu state is collapsed. Opening it reveals the existing Intro, Education, Projects, and Contact links. Content marked TODO mirrors current placeholders.
+Low-fidelity outline of the responsive single-page layout in `src/index.html` at widths up to 430px. The initial menu state is collapsed. Opening it reveals the existing Intro, Education, Projects, and Contact links. Sections without published details show the notice present in the current page.
 
 ```text
 +------------------------------------+
@@ -39,39 +39,43 @@ Low-fidelity outline of the responsive single-page layout in `src/index.html` at
 | +--------------------------------+ |
 | +--------------------------------+ |
 | | PREVIOUS SCHOOL               | |
-| | TODO: add school name         | |
-| | School details not provided   | |
+| | Talant 1                      | |
 | +--------------------------------+ |
 +------------------------------------+
 | SUBJECTS                          |
 | Introductory note                 |
-| [TODO: add completed subjects]    |
+| Details for this section are not  |
+| published yet.                    |
 +------------------------------------+
 | ACHIEVEMENTS                      |
 | Introductory note                 |
-| [TODO: add achievements]          |
+| Details for this section are not  |
+| published yet.                    |
 +------------------------------------+
 | EXTRACURRICULAR                   |
 | Introductory note                 |
-| [TODO: add activities/interests]  |
+| [speedqubeing, caedistry]         |
 +------------------------------------+
 | PROJECTS                          |
 | Introductory text                 |
 | +--------------------------------+ |
-| | 01   TODO: add a project       | |
-| |      Project details and links | |
-| |      have not been provided.   | |
+| | 01   GitLab account            | |
+| |      My GitLab account; there  | |
+| |      are projects there.       | |
 | +--------------------------------+ |
 +------------------------------------+
 | PLANS                             |
 | Introductory note                 |
-| [TODO: add personal and academic  |
-|  plans]                            |
+| Keep deepening my skills in       |
+| DevSecOps and Cloud Engineering   |
+| during my studies at KBTU.        |
 +------------------------------------+
 | CONTACT — centered dark band     |
 | Let’s connect.                    |
-| Public email or GitHub prompt     |
-| [TODO: add email or GitHub link]  |
+| Public GitHub + LinkedIn links    |
+| github.com/k1ay0ffx               |
+| linkedin.com/in/nursultan-        |
+| atamuratov                        |
 +------------------------------------+
 | PRIVACY                          |
 | [◎] Privacy statement about      |

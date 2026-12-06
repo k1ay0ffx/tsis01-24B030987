@@ -30,9 +30,9 @@ The header is sticky and contains the Nurs brand link, same-page links to Intro,
 3. Subjects.
 4. Achievements.
 5. Extracurricular activities and interests.
-6. Projects: a highlighted project placeholder card.
+6. Projects: a highlighted linked card for the GitLab account, with the supplied note that there are projects there.
 7. Plans.
-8. Contact: a dark, centered band with a TODO contact value.
+8. Contact: a dark, centered band with the supplied GitHub and LinkedIn profile links.
 9. Privacy statement.
 10. Footer with the project label and a back-to-top link.
 
@@ -44,10 +44,10 @@ At widths up to 760px, the navigation becomes a collapsible menu, the hero becom
 
 - A skip-to-content link becomes visible on keyboard focus.
 - Navigation, language controls, and the menu use native links and buttons with accessible labels and state attributes.
-- The selected language updates localized page text, the document `<html lang>`, the title and meta description, and the language buttons' pressed state. The choice is saved in `localStorage`.
+- The selected language updates localized page text, the document `<html lang>`, the title and meta description, and the language buttons' pressed state. The code saves and reads the choice in `localStorage`; T-13 records an earlier reported reload failure, while a later deployed-site RU/KK reload retest passed in T-18. No repository source fix is recorded, and the differing results are unexplained.
 - The mobile menu exposes `aria-expanded`, closes when a navigation link is selected, and closes on Escape while returning focus to its button.
 - Keyboard focus has a visible outline style, and hover/focus states are defined for navigation and actions.
 - Intro elements use a short rise-in animation; transitions are also used for selected controls. A `prefers-reduced-motion: reduce` media query minimizes animation and transition durations and disables smooth scrolling.
 - The design uses semantic sections and headings and contains no image elements requiring alternative text in the current HTML.
 
-These are source-level design notes, not a substitute for recorded manual keyboard, contrast, or cross-browser verification. Refer to [`04_testing.md`](04_testing.md) and [`tests.csv`](tests.csv) for recorded results and checks that remain NOT RUN.
+These are source-level design notes, not a substitute for recorded verification. Refer to [`04_testing.md`](04_testing.md) and [`tests.csv`](tests.csv) for the recorded passing checks, historical T-13 failure, and passing T-18 retest.

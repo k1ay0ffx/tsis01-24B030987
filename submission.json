@@ -12,8 +12,7 @@
   "known_limitations": [
     "Static frontend with no backend or authentication.",
     "No contact form; contact is through the supplied public GitHub and LinkedIn profile links.",
-    "Completed subjects, achievements, and plans remain TODO because details have not been supplied.",
-    "The projects section links to the GitLab account; individual project descriptions have not been supplied.",
-    "The reported selected-language restoration after reload failed (T-13 in docs/tests.csv)."
+    "Subject and achievement details are deliberately not published; those sections show a notice. Plans have a short statement about continuing DevSecOps and Cloud Engineering studies at KBTU.",
+    "The projects section links to the GitLab account; individual project descriptions have not been supplied."
   ]
 }
