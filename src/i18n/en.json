@@ -1,0 +1,95 @@
+{
+  "title": "Nurs — Personal website",
+  "description": "Nurs — Computer Systems & Software Engineering student at KBTU in Almaty, interested in DevSecOps and Cloud Engineering.",
+  "skipLink": "Skip to content",
+  "nav": {
+    "intro": "Intro",
+    "education": "Education",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "eyebrow": "Computer Systems & Software Engineering · KBTU",
+    "greeting": "Hello, I’m",
+    "summary": "A student in Almaty exploring how secure software and cloud infrastructure come together.",
+    "focusLabel": "AREAS I’M FOCUSING ON",
+    "devsecops": "DevSecOps",
+    "cloud": "Cloud Engineering",
+    "educationCta": "Explore my background",
+    "projectsCta": "View projects",
+    "note": "Building a foundation in computing, with curiosity for secure systems and the cloud.",
+    "profileLabel": "01 / PROFILE",
+    "location": "Almaty, Kazakhstan"
+  },
+  "education": {
+    "kicker": "01 — LEARNING",
+    "title": "Education",
+    "intro": "My current studies and the path that brought me here.",
+    "currentLabel": "CURRENT STUDY",
+    "program": "Computer Systems & Software Engineering",
+    "city": "Almaty",
+    "focus": "Focus: DevSecOps and Cloud Engineering",
+    "previousLabel": "PREVIOUS SCHOOL",
+    "previousValue": "TODO: add school name",
+    "previousNote": "School details have not been provided yet."
+  },
+  "subjects": {
+    "kicker": "02 — COURSEWORK",
+    "title": "Subjects",
+    "intro": "A place for the subjects I’ve completed."
+  },
+  "achievements": {
+    "kicker": "03 — MILESTONES",
+    "title": "Achievements",
+    "intro": "A place for achievements you’d like to share."
+  },
+  "activities": {
+    "kicker": "04 — BEYOND CLASS",
+    "title": "Extracurricular",
+    "intro": "Interests and activities outside my coursework."
+  },
+  "projects": {
+    "kicker": "05 — SELECTED WORK",
+    "title": "Projects",
+    "intro": "A growing collection of things I’ve worked on.",
+    "todoTitle": "TODO: add a project",
+    "todoDescription": "Project details and links have not been provided yet."
+  },
+  "plans": {
+    "kicker": "06 — NEXT",
+    "title": "Plans",
+    "intro": "What I’m working toward, as I shape my path in technology."
+  },
+  "contact": {
+    "kicker": "07 — SAY HELLO",
+    "title": "Let’s connect.",
+    "intro": "For now, add a public email address or GitHub profile here.",
+    "todo": "TODO: add an email address or GitHub profile link"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "text": "This static site shares only the information intentionally added by Nurs. It has no contact form or tracking. Please do not add private details such as a phone number, home address, or grades."
+  },
+  "footer": {
+    "note": "Made as a personal course project · TSIS #01",
+    "top": "Back to top"
+  },
+  "lists": {
+    "subjects": ["TODO: add completed subjects"],
+    "achievements": ["TODO: add achievements"],
+    "activities": ["TODO: add extracurricular activities and interests"],
+    "plans": ["TODO: add personal and academic plans"]
+  },
+  "accessibility": {
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu",
+    "home": "Nurs — home",
+    "languageKazakh": "Kazakh language",
+    "languageRussian": "Russian language",
+    "languageEnglish": "English language",
+    "navigation": "Main navigation",
+    "language": "Choose language",
+    "focusAreas": "Areas of focus",
+    "profileOverview": "Profile overview"
+  }
+}
