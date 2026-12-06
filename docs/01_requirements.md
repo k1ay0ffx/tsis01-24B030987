@@ -2,48 +2,56 @@
 
 ## Scope
 
-This draft describes the current one-page, static personal website in `src/`. The site presents only information supplied so far: Nurs, Computer Systems & Software Engineering at KBTU in Almaty, and an interest in DevSecOps and Cloud Engineering. Missing school, subjects, achievements, extracurricular activities/interests, projects, plans, and contact details remain TODOs; this document does not infer or invent those facts.
+This document describes the current one-page, static personal website in `src/`. The site presents the supplied profile information: Nurs, Computer Systems & Software Engineering at KBTU in Almaty, with a focus on DevSecOps and Cloud Engineering. The education section also lists Talant 1 as the previous school. Activities/interests are shown exactly as supplied: `speedqubeing, caedistry`. The projects section links to the supplied GitLab account and says that there are projects there. Contact links are the supplied GitHub and LinkedIn profiles.
 
-The machine-readable requirements are in [`requirements.csv`](requirements.csv). Its header is `id,type,parent,text,priority,iteration`; status and verification notes are included in each row's `text` field to preserve that schema. Requirement IDs in the CSV are draft tracking IDs, not IDs from a previously completed specification.
+Completed subjects, achievements, and plans remain TODO because no details for those sections have been supplied. This document does not infer or invent personal facts. The public-contact entries are the owner-supplied links; the page does not publish a phone number, street address, or grades.
+
+The machine-readable requirements are in [`requirements.csv`](requirements.csv). The header remains `id,type,parent,text,priority,iteration`; all requirement IDs and parent links are retained, and status and evidence notes live in each row's `text` field.
 
 ## Current implementation
 
-- A single page at `src/index.html` contains the intro, education, subjects, achievements, activities, projects, plans, contact, and privacy sections.
-- `src/app.js` loads the selected locale from `src/i18n/{kk,ru,en}.json`, updates visible text and `<html lang>`, and stores the selected locale in `localStorage`.
-- The static page uses local CSS/JavaScript/JSON files, a responsive navigation toggle, and TODO placeholders for details not provided.
-- The contact section has no actual email or GitHub URL yet. There is no backend, form, or analytics code in `src/`.
-- Known gaps from source review: some small-text color combinations do not meet WCAG AA contrast; language controls expose abbreviations; the mobile menu does not close on Escape; English fallback strings are duplicated between HTML and `en.json`; the meta description remains English after switching locales.
+- `src/index.html` contains one semantic page with intro, education, subjects, achievements, activities, projects, plans, contact, and privacy sections.
+- `src/i18n/kk.json`, `src/i18n/ru.json`, and `src/i18n/en.json` hold locale content. `src/app.js` applies translated text, updates `<html lang>`, the page title and meta description, and localized accessible names.
+- Language buttons have `aria-label` values. The mobile menu exposes `aria-expanded`; Escape closes it and returns focus to the menu button.
+- `src/style.css` contains responsive styling and the corrected `--muted-strong` color token for the reviewed low-contrast labels. English fallback copy remains in HTML so the page has readable content before or without JavaScript.
+- `package.json` declares `@playwright/test` and the `test` script; the browser tests are in `tests/site.spec.js`.
+- The static site is deployed on InfinityFree at [https://softwaretsis01.freehosting.dev](https://softwaretsis01.freehosting.dev). The supplied HTTPS opening report and screenshots are recorded in `docs/tests.csv` and `docs/evidence/`.
 
-## Status and verification rules
+## Known gaps
 
-- **Implemented** means the behavior or structure is present in source. It does not mean a test passed.
-- **Partial / pending** means content or behavior is absent, incomplete, or known to need follow-up.
-- The Playwright spec exists at `tests/site.spec.js`, but it has **not been run**; `@playwright/test` is not installed in the current workspace and there is no package manifest.
-- A separate direct Chromium viewport emulation was run at 375px. It measured `documentElement.scrollWidth` and `clientWidth` as 375 for kk, ru, and en. This is a viewport smoke measurement, not execution of the Playwright suite.
-- The deployment to InfinityFree has not been performed or verified.
+- The selected locale is written to and read from `localStorage` in source, but the reported language-restoration check after reload failed (T-13). The cause has not been established or fixed.
+- Completed subjects, achievements, and plans remain TODO placeholders.
+- The project information identifies the GitLab account and says there are projects there; no individual project descriptions were supplied.
+- The source security review was not a comprehensive secret scan or penetration test. The HTTPS opening report is not an uptime assessment or an independent review of the hosting account configuration.
+- Some English fallback copy is duplicated between `src/index.html` and the English locale JSON. It is intentionally retained so the page remains readable without JavaScript.
+
+## Status and verification
+
+Implementation status and test outcomes are distinct. Source code can implement a behavior without proving that it works in every environment; recorded results are tracked in [`tests.csv`](tests.csv).
+
+- `docs/tests.csv` has 17 records: 15 PASS and 2 FAIL. One FAIL records the initial desktop keyboard-test failure caused by a brittle focus-order assumption; that test was corrected and its rerun is PASS. The other FAIL is the reported failure to restore the selected language after reload.
+- The final Playwright run reports 7 passed tests in [`evidence/playwright-run-2.txt`](evidence/playwright-run-2.txt). These cover language switching, required `data-section` blocks, no horizontal scroll at 375px, image alt attributes, internal links, desktop Tab/Enter navigation, and mobile-menu Enter/Escape/focus return. The first five checks are also recorded in [`evidence/playwright-run.txt`](evidence/playwright-run.txt).
+- The owner reports PASS for the phone check, deployed HTTPS opening, Firefox check, and Kazakh-letter rendering on the deployed site. A friend’s check on another device is also reported PASS. The deployed education/subjects, achievements/activities/projects/plans, and contact/privacy content checks after the update are reported PASS. Where no separate artifact was supplied, these remain user-reported results in `tests.csv`.
+- The source-level security review found text-based translation rendering and no `http://` asset reference in `src/`; it was not a comprehensive security assessment.
+
+No results are claimed beyond those recorded in `tests.csv` and the referenced evidence.
 
 ## Iterations
 
-### Iteration 1 — Static portfolio foundation (current baseline)
+### Iteration 1 — Foundation
 
-**Present in source:** one-page semantic layout; intro and current study facts; same-page navigation; KK/RU/EN buttons; translation JSON; language persistence code; mobile menu; required `data-section` blocks; privacy statement; responsive styles; TODO placeholders; and an authored Playwright spec.
+I established the static HTML/CSS/JavaScript project structure and project conventions, then built the single-page responsive profile with semantic sections, KK/RU/EN locale files, language switching, localStorage code, a mobile navigation control, and privacy copy. Personal information not yet provided was left as TODO. The baseline also added the Playwright package and site checks. The commit history records the setup, multilingual site, test/package work, and initial requirements/deployment evidence.
 
-**Verification state:** source inspection confirms these implementations. The Playwright suite has not been executed. The 375px Chromium viewport smoke measurement described above was run for all three locales.
+### Iteration 2 — Accessibility fixes after AI review, content, tests, and deployment
 
-### Iteration 2 — Content completion, accessibility, and release readiness (planned)
+After AI review, the affected low-contrast text styles were updated to use `--muted-strong`; localized `aria-label` values were added to the language buttons; the mobile menu was made to close on Escape and return focus; and the meta description and profile label were localized. These behaviors are present in source, and the desktop/mobile keyboard checks are recorded PASS in `tests.csv`.
 
-- Add only owner-approved values for previous school, completed subjects, achievements, extracurricular interests, projects, plans, and a public email or GitHub link.
-- Improve low-contrast small text, provide unambiguous accessible names for language buttons, and support closing the mobile navigation with Escape and sensible focus restoration.
-- Remove or manage duplicated English fallback content and localize the meta description and remaining English-only labels.
-- Add a reproducible Playwright dependency/script, run `tests/site.spec.js`, record results, and resolve failures.
-- Complete documentation and verify HTTPS static deployment on InfinityFree.
-
-These are planned items, not completed work.
+I then replaced only the supplied content placeholders: Talant 1, `speedqubeing, caedistry`, the GitLab account link, and the GitHub and LinkedIn links. Subjects, achievements, and plans remain TODO. The final Playwright run records seven passing tests, with the initial keyboard-test failure and correction kept in the ledger. The HTTPS site is deployed on InfinityFree at the URL above. The language-restoration check after reload remains FAIL and is not represented as resolved.
 
 ## Requirement map
 
 | Area | IDs | Current state |
 |---|---|---|
-| Functional requirements | FR-01–FR-11 | Core layout and controls are present; personal-content sections and contact details still contain TODOs. |
-| Non-functional requirements | NFR-01–NFR-08 | Static/security constraints are reflected in source; accessibility, content separation, and deployment have known gaps or pending verification. |
-| User stories and acceptance criteria | US-01–US-06, AC-01–AC-06 | Criteria are drafted in the CSV. They are not represented as completed test results. |
+| Functional requirements | FR-01–FR-11 | Site structure and supplied details are implemented; subjects, achievements, and plans remain TODO; reload persistence has a reported failure. |
+| Non-functional requirements | NFR-01–NFR-08 | Static implementation, localized accessible controls, reviewed contrast changes, local resources, responsive layout, and HTTPS deployment are recorded; source review is not a full security assessment. |
+| User stories and acceptance criteria | US-01–US-06, AC-01–AC-06 | Each AC has a test-ledger row; see `docs/tests.csv` for its recorded PASS/FAIL status and evidence. |
