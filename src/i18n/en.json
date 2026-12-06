@@ -75,10 +75,10 @@
     "top": "Back to top"
   },
   "lists": {
-    "subjects": ["TODO: add completed subjects"],
-    "achievements": ["TODO: add achievements"],
+    "subjects": ["Details for this section are not published yet."],
+    "achievements": ["Details for this section are not published yet."],
     "activities": ["speedqubeing, caedistry"],
-    "plans": ["TODO: add personal and academic plans"]
+    "plans": ["Keep deepening my skills in DevSecOps and Cloud Engineering during my studies at KBTU."]
   },
   "accessibility": {
     "menuOpen": "Open navigation menu",
