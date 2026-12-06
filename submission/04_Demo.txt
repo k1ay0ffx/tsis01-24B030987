@@ -1,0 +1,9 @@
+URL: https://softwaretsis01.freehosting.dev
+Commit: v1.0
+Test credentials: not required (the site has no login)
+Known limitations:
+- Static frontend with no backend or authentication.
+- No contact form; contact is through public GitHub and LinkedIn profile links.
+- Subject and achievement details are deliberately not published; those sections show a notice. Plans have a short statement about continuing DevSecOps and Cloud Engineering studies at KBTU.
+- The projects section links to the GitLab account; individual project descriptions have not been supplied.
+- Test T-13 (language not restored after reload, user-reported) failed once; the browser retest T-18 passed and no source fix is recorded, so the difference is unexplained (see docs/tests.csv, docs/04_testing.md).

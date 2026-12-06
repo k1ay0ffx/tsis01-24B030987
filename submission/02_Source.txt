@@ -1,0 +1,21 @@
+TSIS #01 - Source
+
+Student: Atamuratov Nursultan (24B030987), group Thu, 14 - 17
+
+Repository (GitHub, public): https://github.com/k1ay0ffx/tsis01-24B030987
+Release tag: v1.0
+
+Vibe-coding platform: Zed (Zed Agent), model GPT-6 Luna
+Vibe-coding platform project / repository: https://github.com/k1ay0ffx/tsis01-24B030987
+(the work was done in this repository with Zed Agent; there is no separate platform-hosted repository)
+
+Repository contents:
+- src/            website files as uploaded to htdocs (HTML, CSS, JS, i18n JSON)
+- tests/          Playwright tests
+- docs/           requirements, content/privacy, design, testing, AI review, deployment,
+                  reflection, checkpoints, requirements.csv, tests.csv, diagrams/, evidence/
+- ai/             AI exchanges (exchange-01.md ... exchange-07.md)
+- README.md, AGENTS.md, LICENSES.md, submission.json
+- Diagram sources (Mermaid): docs/diagrams/sequence.mmd, components.mmd, sitemap.mmd
+- Wireframes (text): docs/diagrams/wireframe-desktop.md, wireframe-mobile.md
+- Licence information: LICENSES.md
