@@ -1,0 +1,19 @@
+{
+  "student_id": "24B030987",
+  "full_name": "Atamuratov Nursultan",
+  "group": "Thu, 14 - 17",
+  "site_url": "https://softwaretsis01.freehosting.dev",
+  "repo_url": "https://github.com/k1ay0ffx/tsis01-24B030987",
+  "release_tag": "v1.0",
+  "vibe_platform": "Zed",
+  "vibe_project_url": "https://github.com/k1ay0ffx/tsis01-24B030987",
+  "languages": ["kk", "ru", "en"],
+  "has_auth": false,
+  "known_limitations": [
+    "Static frontend with no backend or authentication.",
+    "No contact form; contact is through the supplied public GitHub and LinkedIn profile links.",
+    "Completed subjects, achievements, and plans remain TODO because details have not been supplied.",
+    "The projects section links to the GitLab account; individual project descriptions have not been supplied.",
+    "The reported selected-language restoration after reload failed (T-13 in docs/tests.csv)."
+  ]
+}
